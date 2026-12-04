@@ -93,7 +93,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </p>
 
             <div class="brand-message">
-                <h2>Your Scholarship Journey Starts Here!</h2>
+                <h2>Keep your scholarship. Know where you stand.</h2>
                 <p>
                     Monitor your academic progress, track scholarship
                     requirements, and stay updated with important alerts.
